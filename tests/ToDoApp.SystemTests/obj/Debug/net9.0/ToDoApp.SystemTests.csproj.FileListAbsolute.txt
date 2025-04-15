@@ -97,3 +97,9 @@ C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemT
 C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\obj\Debug\net9.0\ToDoApp.SystemTests.pdb
 C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\obj\Debug\net9.0\ToDoApp.SystemTests.genruntimeconfig.cache
 C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\obj\Debug\net9.0\ref\ToDoApp.SystemTests.dll
+C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\bin\Debug\net9.0\.msCoverageSourceRootsMapping_ToDoApp.SystemTests
+C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\bin\Debug\net9.0\CoverletSourceRootsMapping_ToDoApp.SystemTests
+C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\bin\Debug\net9.0\ToDoApp.Application.dll
+C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\bin\Debug\net9.0\ToDoApp.Core.dll
+C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\bin\Debug\net9.0\ToDoApp.Core.pdb
+C:\Users\brenn\OneDrive\Área de Trabalho\Piramide Desafio\tests\ToDoApp.SystemTests\bin\Debug\net9.0\ToDoApp.Application.pdb

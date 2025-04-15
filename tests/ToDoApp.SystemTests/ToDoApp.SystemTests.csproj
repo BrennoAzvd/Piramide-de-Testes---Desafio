@@ -18,4 +18,9 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ToDoApp.Core\ToDoApp.Core.csproj" />
+    <ProjectReference Include="..\..\src\ToDoApp.Application\ToDoApp.Application.csproj" />
+  </ItemGroup>
+
 </Project>

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ToDoApp.AcceptanceTests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b05cd9ec58ae717d78838b1297e8c6ee958f9d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+818fde5e2c1d4efdca73f532e38a3f4179f8765d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ToDoApp.AcceptanceTests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ToDoApp.AcceptanceTests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
