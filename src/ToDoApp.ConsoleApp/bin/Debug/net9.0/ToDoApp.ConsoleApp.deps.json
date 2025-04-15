@@ -1,0 +1,55 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ToDoApp.ConsoleApp/1.0.0": {
+        "dependencies": {
+          "ToDoApp.Application": "1.0.0"
+        },
+        "runtime": {
+          "ToDoApp.ConsoleApp.dll": {}
+        }
+      },
+      "ToDoApp.Application/1.0.0": {
+        "dependencies": {
+          "ToDoApp.Core": "1.0.0"
+        },
+        "runtime": {
+          "ToDoApp.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ToDoApp.Core/1.0.0": {
+        "runtime": {
+          "ToDoApp.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ToDoApp.ConsoleApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ToDoApp.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ToDoApp.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -28,9 +28,6 @@ public class Tarefa
         if (string.IsNullOrWhiteSpace(titulo))
             throw new ArgumentException("Título é obrigatório.");
 
-        if (dataVencimento <= DateTime.Now)
-            throw new ArgumentException("Data de vencimento deve ser futura.");
-
         Titulo = titulo;
         Descricao = descricao;
         Prioridade = prioridade;
